@@ -1,0 +1,5 @@
+git init for initializing a repository
+git add . for staging file
+git commit -m " "  for commiting a files
+git push origin main for pushing to the remote repo
+git status for to check project status 
